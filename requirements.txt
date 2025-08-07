@@ -1,0 +1,25 @@
+# Core LangGraph and Neo4j dependencies
+langgraph>=0.2.0
+langchain>=0.1.0
+langchain-openai>=0.1.0
+langchain-anthropic>=0.1.0
+neo4j>=5.17.0
+
+# Search and web tools
+duckduckgo-search>=4.0.0
+requests>=2.31.0
+
+# Visualization and utilities
+matplotlib>=3.7.0
+networkx>=3.2.0
+python-dotenv>=1.0.0
+pydantic>=2.5.0
+typing-extensions>=4.8.0
+
+# Development and debugging
+jupyter>=1.0.0
+ipykernel>=6.26.0
+rich>=13.0.0
+
+# Optional: For enhanced graph visualization
+py2neo>=2021.2.4
